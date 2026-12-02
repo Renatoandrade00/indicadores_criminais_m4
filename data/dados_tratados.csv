@@ -3043,6 +3043,7 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 29º BPM/M,1ª Cia - Itaim Paulista,FURTO OUTROS,2025,Setembro,9,188
 29º BPM/M,1ª Cia - Itaim Paulista,FURTO VEÍCULO,2025,Setembro,9,22
 29º BPM/M,1ª Cia - Itaim Paulista,HOMICÍDIO DOLOSO,2025,Setembro,9,0
+29º BPM/M,1ª Cia - Itaim Paulista,ROUBO DE CARGA,2025,Setembro,9,0
 29º BPM/M,1ª Cia - Itaim Paulista,ROUBO OUTROS,2025,Setembro,9,89
 29º BPM/M,1ª Cia - Itaim Paulista,ROUBO VEÍCULO,2025,Setembro,9,6
 29º BPM/M,2ª Cia - São Miguel Paulista,FURTO OUTROS,2025,Setembro,9,224
@@ -3057,6 +3058,7 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 29º BPM/M,3ª Cia - Jardim Noemia,ROUBO VEÍCULO,2025,Setembro,9,5
 2º BPM/M,1ª Cia - Ponte Rasa,FURTO OUTROS,2025,Setembro,9,175
 2º BPM/M,1ª Cia - Ponte Rasa,FURTO VEÍCULO,2025,Setembro,9,64
+2º BPM/M,1ª Cia - Ponte Rasa,HOMICÍDIO DOLOSO,2025,Setembro,9,0
 2º BPM/M,1ª Cia - Ponte Rasa,ROUBO DE CARGA,2025,Setembro,9,1
 2º BPM/M,1ª Cia - Ponte Rasa,ROUBO OUTROS,2025,Setembro,9,77
 2º BPM/M,1ª Cia - Ponte Rasa,ROUBO VEÍCULO,2025,Setembro,9,6
@@ -3077,10 +3079,12 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 39º BPM/M,1ª Cia - Itaquera,ROUBO VEÍCULO,2025,Setembro,9,2
 39º BPM/M,2ª Cia - Artur Alvim,FURTO OUTROS,2025,Setembro,9,356
 39º BPM/M,2ª Cia - Artur Alvim,FURTO VEÍCULO,2025,Setembro,9,20
+39º BPM/M,2ª Cia - Artur Alvim,ROUBO DE CARGA,2025,Setembro,9,0
 39º BPM/M,2ª Cia - Artur Alvim,ROUBO OUTROS,2025,Setembro,9,51
 39º BPM/M,2ª Cia - Artur Alvim,ROUBO VEÍCULO,2025,Setembro,9,5
 39º BPM/M,3ª Cia - Cidade A E Carvalho,FURTO OUTROS,2025,Setembro,9,194
 39º BPM/M,3ª Cia - Cidade A E Carvalho,FURTO VEÍCULO,2025,Setembro,9,44
+39º BPM/M,3ª Cia - Cidade A E Carvalho,HOMICÍDIO DOLOSO,2025,Setembro,9,0
 39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO DE CARGA,2025,Setembro,9,0
 39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO OUTROS,2025,Setembro,9,86
 39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO VEÍCULO,2025,Setembro,9,5
@@ -3093,10 +3097,13 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 48º BPM/M,2ª Cia - Lajeado,FURTO OUTROS,2025,Setembro,9,186
 48º BPM/M,2ª Cia - Lajeado,FURTO VEÍCULO,2025,Setembro,9,23
 48º BPM/M,2ª Cia - Lajeado,HOMICÍDIO DOLOSO,2025,Setembro,9,1
+48º BPM/M,2ª Cia - Lajeado,ROUBO DE CARGA,2025,Setembro,9,0
 48º BPM/M,2ª Cia - Lajeado,ROUBO OUTROS,2025,Setembro,9,81
 48º BPM/M,2ª Cia - Lajeado,ROUBO VEÍCULO,2025,Setembro,9,14
 48º BPM/M,3ª Cia - Cohab Itaquera,FURTO OUTROS,2025,Setembro,9,85
 48º BPM/M,3ª Cia - Cohab Itaquera,FURTO VEÍCULO,2025,Setembro,9,26
+48º BPM/M,3ª Cia - Cohab Itaquera,HOMICÍDIO DOLOSO,2025,Setembro,9,0
+48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO DE CARGA,2025,Setembro,9,0
 48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO OUTROS,2025,Setembro,9,42
 48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO VEÍCULO,2025,Setembro,9,5
 29º BPM/M,1ª Cia - Itaim Paulista,FURTO OUTROS,2025,Outubro,10,141
@@ -3106,6 +3113,7 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 29º BPM/M,1ª Cia - Itaim Paulista,ROUBO VEÍCULO,2025,Outubro,10,12
 29º BPM/M,2ª Cia - São Miguel Paulista,FURTO OUTROS,2025,Outubro,10,224
 29º BPM/M,2ª Cia - São Miguel Paulista,FURTO VEÍCULO,2025,Outubro,10,18
+29º BPM/M,2ª Cia - São Miguel Paulista,HOMICÍDIO DOLOSO,2025,Outubro,10,0
 29º BPM/M,2ª Cia - São Miguel Paulista,ROUBO DE CARGA,2025,Outubro,10,0
 29º BPM/M,2ª Cia - São Miguel Paulista,ROUBO OUTROS,2025,Outubro,10,64
 29º BPM/M,2ª Cia - São Miguel Paulista,ROUBO VEÍCULO,2025,Outubro,10,5
@@ -3116,6 +3124,7 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 29º BPM/M,3ª Cia - Jardim Noemia,ROUBO VEÍCULO,2025,Outubro,10,9
 2º BPM/M,1ª Cia - Ponte Rasa,FURTO OUTROS,2025,Outubro,10,173
 2º BPM/M,1ª Cia - Ponte Rasa,FURTO VEÍCULO,2025,Outubro,10,65
+2º BPM/M,1ª Cia - Ponte Rasa,HOMICÍDIO DOLOSO,2025,Outubro,10,0
 2º BPM/M,1ª Cia - Ponte Rasa,ROUBO DE CARGA,2025,Outubro,10,1
 2º BPM/M,1ª Cia - Ponte Rasa,ROUBO OUTROS,2025,Outubro,10,71
 2º BPM/M,1ª Cia - Ponte Rasa,ROUBO VEÍCULO,2025,Outubro,10,8
@@ -3135,6 +3144,7 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 39º BPM/M,1ª Cia - Itaquera,ROUBO VEÍCULO,2025,Outubro,10,13
 39º BPM/M,2ª Cia - Artur Alvim,FURTO OUTROS,2025,Outubro,10,244
 39º BPM/M,2ª Cia - Artur Alvim,FURTO VEÍCULO,2025,Outubro,10,22
+39º BPM/M,2ª Cia - Artur Alvim,HOMICÍDIO DOLOSO,2025,Outubro,10,0
 39º BPM/M,2ª Cia - Artur Alvim,ROUBO OUTROS,2025,Outubro,10,47
 39º BPM/M,2ª Cia - Artur Alvim,ROUBO VEÍCULO,2025,Outubro,10,2
 39º BPM/M,3ª Cia - Cidade A E Carvalho,FURTO OUTROS,2025,Outubro,10,190
@@ -3145,6 +3155,7 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO VEÍCULO,2025,Outubro,10,6
 48º BPM/M,1ª Cia - Jardim Robru,FURTO OUTROS,2025,Outubro,10,81
 48º BPM/M,1ª Cia - Jardim Robru,FURTO VEÍCULO,2025,Outubro,10,16
+48º BPM/M,1ª Cia - Jardim Robru,ROUBO DE CARGA,2025,Outubro,10,0
 48º BPM/M,1ª Cia - Jardim Robru,ROUBO OUTROS,2025,Outubro,10,27
 48º BPM/M,1ª Cia - Jardim Robru,ROUBO VEÍCULO,2025,Outubro,10,8
 48º BPM/M,2ª Cia - Lajeado,FURTO OUTROS,2025,Outubro,10,136
@@ -3783,3 +3794,124 @@ BATALHAO,CIA,INDICADOR,ANO,MES,MES_INT,QUANTIDADE
 48º BPM/M,3ª Cia - Cohab Itaquera,FURTO VEÍCULO,2026,Agosto,8,26
 48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO OUTROS,2026,Agosto,8,45
 48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO VEÍCULO,2026,Agosto,8,3
+29º BPM/M,1ª Cia - Itaim Paulista,FURTO OUTROS,2026,Setembro,9,201
+29º BPM/M,1ª Cia - Itaim Paulista,FURTO VEÍCULO,2026,Setembro,9,24
+29º BPM/M,1ª Cia - Itaim Paulista,ROUBO DE CARGA,2026,Setembro,9,1
+29º BPM/M,1ª Cia - Itaim Paulista,ROUBO OUTROS,2026,Setembro,9,81
+29º BPM/M,1ª Cia - Itaim Paulista,ROUBO VEÍCULO,2026,Setembro,9,10
+29º BPM/M,2ª Cia - São Miguel Paulista,FURTO OUTROS,2026,Setembro,9,161
+29º BPM/M,2ª Cia - São Miguel Paulista,FURTO VEÍCULO,2026,Setembro,9,17
+29º BPM/M,2ª Cia - São Miguel Paulista,HOMICÍDIO DOLOSO,2026,Setembro,9,1
+29º BPM/M,2ª Cia - São Miguel Paulista,ROUBO OUTROS,2026,Setembro,9,53
+29º BPM/M,2ª Cia - São Miguel Paulista,ROUBO VEÍCULO,2026,Setembro,9,4
+29º BPM/M,3ª Cia - Jardim Noemia,FURTO OUTROS,2026,Setembro,9,50
+29º BPM/M,3ª Cia - Jardim Noemia,FURTO VEÍCULO,2026,Setembro,9,11
+29º BPM/M,3ª Cia - Jardim Noemia,ROUBO DE CARGA,2026,Setembro,9,0
+29º BPM/M,3ª Cia - Jardim Noemia,ROUBO OUTROS,2026,Setembro,9,40
+29º BPM/M,3ª Cia - Jardim Noemia,ROUBO VEÍCULO,2026,Setembro,9,5
+2º BPM/M,1ª Cia - Ponte Rasa,FURTO OUTROS,2026,Setembro,9,166
+2º BPM/M,1ª Cia - Ponte Rasa,FURTO VEÍCULO,2026,Setembro,9,60
+2º BPM/M,1ª Cia - Ponte Rasa,HOMICÍDIO DOLOSO,2026,Setembro,9,1
+2º BPM/M,1ª Cia - Ponte Rasa,ROUBO DE CARGA,2026,Setembro,9,0
+2º BPM/M,1ª Cia - Ponte Rasa,ROUBO OUTROS,2026,Setembro,9,71
+2º BPM/M,1ª Cia - Ponte Rasa,ROUBO VEÍCULO,2026,Setembro,9,11
+2º BPM/M,2ª Cia - Vila Jacuí,FURTO OUTROS,2026,Setembro,9,115
+2º BPM/M,2ª Cia - Vila Jacuí,FURTO VEÍCULO,2026,Setembro,9,31
+2º BPM/M,2ª Cia - Vila Jacuí,ROUBO DE CARGA,2026,Setembro,9,1
+2º BPM/M,2ª Cia - Vila Jacuí,ROUBO OUTROS,2026,Setembro,9,55
+2º BPM/M,2ª Cia - Vila Jacuí,ROUBO VEÍCULO,2026,Setembro,9,4
+2º BPM/M,3ª Cia - Ermelino Matarazzo,FURTO OUTROS,2026,Setembro,9,94
+2º BPM/M,3ª Cia - Ermelino Matarazzo,FURTO VEÍCULO,2026,Setembro,9,31
+2º BPM/M,3ª Cia - Ermelino Matarazzo,ROUBO OUTROS,2026,Setembro,9,48
+2º BPM/M,3ª Cia - Ermelino Matarazzo,ROUBO VEÍCULO,2026,Setembro,9,2
+39º BPM/M,1ª Cia - Itaquera,FURTO OUTROS,2026,Setembro,9,105
+39º BPM/M,1ª Cia - Itaquera,FURTO VEÍCULO,2026,Setembro,9,47
+39º BPM/M,1ª Cia - Itaquera,HOMICÍDIO DOLOSO,2026,Setembro,9,0
+39º BPM/M,1ª Cia - Itaquera,ROUBO OUTROS,2026,Setembro,9,59
+39º BPM/M,1ª Cia - Itaquera,ROUBO VEÍCULO,2026,Setembro,9,3
+39º BPM/M,2ª Cia - Artur Alvim,FURTO OUTROS,2026,Setembro,9,184
+39º BPM/M,2ª Cia - Artur Alvim,FURTO VEÍCULO,2026,Setembro,9,29
+39º BPM/M,2ª Cia - Artur Alvim,ROUBO DE CARGA,2026,Setembro,9,1
+39º BPM/M,2ª Cia - Artur Alvim,ROUBO OUTROS,2026,Setembro,9,58
+39º BPM/M,2ª Cia - Artur Alvim,ROUBO VEÍCULO,2026,Setembro,9,3
+39º BPM/M,3ª Cia - Cidade A E Carvalho,FURTO OUTROS,2026,Setembro,9,147
+39º BPM/M,3ª Cia - Cidade A E Carvalho,FURTO VEÍCULO,2026,Setembro,9,62
+39º BPM/M,3ª Cia - Cidade A E Carvalho,HOMICÍDIO DOLOSO,2026,Setembro,9,4
+39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO DE CARGA,2026,Setembro,9,1
+39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO OUTROS,2026,Setembro,9,48
+39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO VEÍCULO,2026,Setembro,9,5
+48º BPM/M,1ª Cia - Jardim Robru,FURTO OUTROS,2026,Setembro,9,64
+48º BPM/M,1ª Cia - Jardim Robru,FURTO VEÍCULO,2026,Setembro,9,2
+48º BPM/M,1ª Cia - Jardim Robru,ROUBO DE CARGA,2026,Setembro,9,0
+48º BPM/M,1ª Cia - Jardim Robru,ROUBO OUTROS,2026,Setembro,9,35
+48º BPM/M,1ª Cia - Jardim Robru,ROUBO VEÍCULO,2026,Setembro,9,2
+48º BPM/M,2ª Cia - Lajeado,FURTO OUTROS,2026,Setembro,9,109
+48º BPM/M,2ª Cia - Lajeado,FURTO VEÍCULO,2026,Setembro,9,18
+48º BPM/M,2ª Cia - Lajeado,HOMICÍDIO DOLOSO,2026,Setembro,9,0
+48º BPM/M,2ª Cia - Lajeado,ROUBO DE CARGA,2026,Setembro,9,1
+48º BPM/M,2ª Cia - Lajeado,ROUBO OUTROS,2026,Setembro,9,52
+48º BPM/M,2ª Cia - Lajeado,ROUBO VEÍCULO,2026,Setembro,9,8
+48º BPM/M,3ª Cia - Cohab Itaquera,FURTO OUTROS,2026,Setembro,9,122
+48º BPM/M,3ª Cia - Cohab Itaquera,FURTO VEÍCULO,2026,Setembro,9,26
+48º BPM/M,3ª Cia - Cohab Itaquera,HOMICÍDIO DOLOSO,2026,Setembro,9,1
+48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO DE CARGA,2026,Setembro,9,2
+48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO OUTROS,2026,Setembro,9,33
+48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO VEÍCULO,2026,Setembro,9,2
+29º BPM/M,1ª Cia - Itaim Paulista,FURTO OUTROS,2026,Outubro,10,169
+29º BPM/M,1ª Cia - Itaim Paulista,FURTO VEÍCULO,2026,Outubro,10,32
+29º BPM/M,1ª Cia - Itaim Paulista,ROUBO OUTROS,2026,Outubro,10,90
+29º BPM/M,1ª Cia - Itaim Paulista,ROUBO VEÍCULO,2026,Outubro,10,5
+29º BPM/M,2ª Cia - São Miguel Paulista,FURTO OUTROS,2026,Outubro,10,167
+29º BPM/M,2ª Cia - São Miguel Paulista,FURTO VEÍCULO,2026,Outubro,10,15
+29º BPM/M,2ª Cia - São Miguel Paulista,HOMICÍDIO DOLOSO,2026,Outubro,10,2
+29º BPM/M,2ª Cia - São Miguel Paulista,ROUBO OUTROS,2026,Outubro,10,48
+29º BPM/M,2ª Cia - São Miguel Paulista,ROUBO VEÍCULO,2026,Outubro,10,5
+29º BPM/M,3ª Cia - Jardim Noemia,FURTO OUTROS,2026,Outubro,10,66
+29º BPM/M,3ª Cia - Jardim Noemia,FURTO VEÍCULO,2026,Outubro,10,12
+29º BPM/M,3ª Cia - Jardim Noemia,ROUBO OUTROS,2026,Outubro,10,33
+29º BPM/M,3ª Cia - Jardim Noemia,ROUBO VEÍCULO,2026,Outubro,10,6
+2º BPM/M,1ª Cia - Ponte Rasa,FURTO OUTROS,2026,Outubro,10,164
+2º BPM/M,1ª Cia - Ponte Rasa,FURTO VEÍCULO,2026,Outubro,10,70
+2º BPM/M,1ª Cia - Ponte Rasa,HOMICÍDIO DOLOSO,2026,Outubro,10,2
+2º BPM/M,1ª Cia - Ponte Rasa,ROUBO DE CARGA,2026,Outubro,10,0
+2º BPM/M,1ª Cia - Ponte Rasa,ROUBO OUTROS,2026,Outubro,10,93
+2º BPM/M,1ª Cia - Ponte Rasa,ROUBO VEÍCULO,2026,Outubro,10,9
+2º BPM/M,2ª Cia - Vila Jacuí,FURTO OUTROS,2026,Outubro,10,116
+2º BPM/M,2ª Cia - Vila Jacuí,FURTO VEÍCULO,2026,Outubro,10,39
+2º BPM/M,2ª Cia - Vila Jacuí,HOMICÍDIO DOLOSO,2026,Outubro,10,0
+2º BPM/M,2ª Cia - Vila Jacuí,ROUBO OUTROS,2026,Outubro,10,55
+2º BPM/M,2ª Cia - Vila Jacuí,ROUBO VEÍCULO,2026,Outubro,10,5
+2º BPM/M,3ª Cia - Ermelino Matarazzo,FURTO OUTROS,2026,Outubro,10,90
+2º BPM/M,3ª Cia - Ermelino Matarazzo,FURTO VEÍCULO,2026,Outubro,10,19
+2º BPM/M,3ª Cia - Ermelino Matarazzo,HOMICÍDIO DOLOSO,2026,Outubro,10,0
+2º BPM/M,3ª Cia - Ermelino Matarazzo,ROUBO OUTROS,2026,Outubro,10,31
+2º BPM/M,3ª Cia - Ermelino Matarazzo,ROUBO VEÍCULO,2026,Outubro,10,1
+39º BPM/M,1ª Cia - Itaquera,FURTO OUTROS,2026,Outubro,10,91
+39º BPM/M,1ª Cia - Itaquera,FURTO VEÍCULO,2026,Outubro,10,33
+39º BPM/M,1ª Cia - Itaquera,ROUBO OUTROS,2026,Outubro,10,47
+39º BPM/M,1ª Cia - Itaquera,ROUBO VEÍCULO,2026,Outubro,10,4
+39º BPM/M,2ª Cia - Artur Alvim,FURTO OUTROS,2026,Outubro,10,274
+39º BPM/M,2ª Cia - Artur Alvim,FURTO VEÍCULO,2026,Outubro,10,20
+39º BPM/M,2ª Cia - Artur Alvim,HOMICÍDIO DOLOSO,2026,Outubro,10,1
+39º BPM/M,2ª Cia - Artur Alvim,ROUBO OUTROS,2026,Outubro,10,66
+39º BPM/M,2ª Cia - Artur Alvim,ROUBO VEÍCULO,2026,Outubro,10,5
+39º BPM/M,3ª Cia - Cidade A E Carvalho,FURTO OUTROS,2026,Outubro,10,123
+39º BPM/M,3ª Cia - Cidade A E Carvalho,FURTO VEÍCULO,2026,Outubro,10,55
+39º BPM/M,3ª Cia - Cidade A E Carvalho,HOMICÍDIO DOLOSO,2026,Outubro,10,2
+39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO OUTROS,2026,Outubro,10,70
+39º BPM/M,3ª Cia - Cidade A E Carvalho,ROUBO VEÍCULO,2026,Outubro,10,6
+48º BPM/M,1ª Cia - Jardim Robru,FURTO OUTROS,2026,Outubro,10,54
+48º BPM/M,1ª Cia - Jardim Robru,FURTO VEÍCULO,2026,Outubro,10,22
+48º BPM/M,1ª Cia - Jardim Robru,ROUBO DE CARGA,2026,Outubro,10,2
+48º BPM/M,1ª Cia - Jardim Robru,ROUBO OUTROS,2026,Outubro,10,41
+48º BPM/M,1ª Cia - Jardim Robru,ROUBO VEÍCULO,2026,Outubro,10,5
+48º BPM/M,2ª Cia - Lajeado,FURTO OUTROS,2026,Outubro,10,107
+48º BPM/M,2ª Cia - Lajeado,FURTO VEÍCULO,2026,Outubro,10,23
+48º BPM/M,2ª Cia - Lajeado,HOMICÍDIO DOLOSO,2026,Outubro,10,2
+48º BPM/M,2ª Cia - Lajeado,ROUBO DE CARGA,2026,Outubro,10,1
+48º BPM/M,2ª Cia - Lajeado,ROUBO OUTROS,2026,Outubro,10,63
+48º BPM/M,2ª Cia - Lajeado,ROUBO VEÍCULO,2026,Outubro,10,15
+48º BPM/M,3ª Cia - Cohab Itaquera,FURTO OUTROS,2026,Outubro,10,105
+48º BPM/M,3ª Cia - Cohab Itaquera,FURTO VEÍCULO,2026,Outubro,10,26
+48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO OUTROS,2026,Outubro,10,37
+48º BPM/M,3ª Cia - Cohab Itaquera,ROUBO VEÍCULO,2026,Outubro,10,2
